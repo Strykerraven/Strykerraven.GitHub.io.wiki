@@ -1,6 +1,6 @@
 #JasonB.xyz Wiki
 
-__I personally hate markdown and while easy to learn I do not find it any easier than just using html which is easy enough and more straight forward of you understand tags. I also know CSS3 which takes care of all the formatting and thus dont need tags like strong and bold etc for styling.
+_I personally hate markdown and while easy to learn I do not find it any easier than just using html which is easy enough and more straight forward of you understand tags. I also know CSS3 which takes care of all the formatting and thus dont need tags like strong and bold etc for styling._
 
 ##Bugs:
 * Need to watch Mobile for 
